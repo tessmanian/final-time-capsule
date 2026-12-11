@@ -1,0 +1,35 @@
+[
+  {
+    "ecosystem": "OpenAI",
+    "tools": [
+      { "name": "ChatGPT", "mark": "CG", "icon": "assets/icons/chatgpt.png", "version": "GPT-5.6 Sol", "usage": "Tested prompts, revised writing, explored design ideas" },
+      { "name": "ChatGPT Images", "mark": "CI", "icon": "assets/icons/chatgpt.png", "version": "GPT Image", "usage": "Illustrated comics, infographics, and character references" },
+      { "name": "ChatGPT Dot", "mark": "D", "icon": "assets/icons/chatgpt.png", "version": "Not recorded", "usage": "Audited coursework and organized Notebook sources" },
+      { "name": "Codex", "mark": ">_", "icon": "assets/icons/toolkit/codex.svg", "version": "Not recorded", "usage": "Built H.Y.P.E. and assembled the Firehose deck" }
+    ]
+  },
+  {
+    "ecosystem": "Google",
+    "tools": [
+      { "name": "Gemini", "mark": "✦", "icon": "assets/icons/toolkit/gemini.svg", "version": "3.1 Pro", "usage": "Compared rhetoric and AI persuasion responses" },
+      { "name": "Gemini Notebook", "mark": "N", "icon": "assets/icons/toolkit/notebook.svg", "version": "Not recorded", "usage": "Generated slides, video explainers, and website prototypes" },
+      { "name": "Nano Banana", "mark": "NB", "icon": "assets/icons/toolkit/nanobanana.svg", "version": "Not recorded", "usage": "Created trading cards, references, and website art" },
+      { "name": "Google Flow", "mark": "F", "icon": "assets/icons/toolkit/flow.png", "version": "Veo 3.1 Lite", "usage": "Made Glitches and assembled The Last Employee" },
+      { "name": "Omni in Google Flow", "mark": "O", "icon": "assets/icons/toolkit/flow.png", "version": "1.1 Flash", "usage": "Animated a scene from The Idea Graveyard" },
+      { "name": "Google AI Studio", "mark": "AS", "icon": "assets/icons/toolkit/aistudio.svg", "version": "Gemini 4 Neon", "usage": "Built The Revolving Boardroom dashboard" }
+    ]
+  },
+  {
+    "ecosystem": "Anthropic",
+    "tools": [
+      { "name": "Claude", "mark": "C", "icon": "assets/icons/claude.png", "version": "Sonnet 5 Medium", "usage": "Compared five answers about AI persuasion" }
+    ]
+  },
+  {
+    "ecosystem": "Independent",
+    "tools": [
+      { "name": "Suno", "mark": "S", "icon": "assets/icons/toolkit/suno.svg", "version": "chirp-hawk-t1, chirp-sfx-t2", "usage": "Made Firehose, persuasion song, and H.Y.P.E. tracks" },
+      { "name": "Recraft", "mark": "R", "icon": "assets/icons/toolkit/recraft.svg", "version": "Not recorded", "usage": "Made the wordless Firehose sticker sheet" }
+    ]
+  }
+]

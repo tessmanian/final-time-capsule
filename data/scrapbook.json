@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "title": "Fall 2026 AI Coursework Scrapbook",
+  "pathBase": "project-root",
+  "projects": [
+    {
+      "id": "gemini-ice-breaker",
+      "assignmentTitle": "Ice Breaker Forum (Introductions)",
+      "description": "I wanted to understand how AI worked, with bonus points if it connected to ethics or cybersecurity. Gemini turned my intro into an infographic that gave puppy snuggles, random trivia, and the elusive act of sleeping the same visual weight as my academic goals. Cute infographic. Only a few errors.",
+      "title": "Gemini Ice Breaker Infographic",
+      "week": 0,
+      "weekLabel": "WK00",
+      "media": [
+        {
+          "title": "Gemini Ice Breaker Infographic",
+          "type": "image",
+          "path": "assets/scrapbook/wk00-gemini-ice-breaker/gemini-ice-breaker-infographic.jpeg",
+          "originalFilename": "WK00_Gemini_infographic.jpeg",
+          "width": 2816,
+          "height": 1536,
+          "mimeType": "image/jpeg",
+          "previewPath": "assets/scrapbook/wk00-gemini-ice-breaker/gemini-ice-breaker-infographic.jpeg"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk00-gemini-ice-breaker/gemini-ice-breaker-infographic.jpeg"
+    },
+    {
+      "id": "history-of-ai",
+      "assignmentTitle": "History of AI (Watch Discussion Lecture)",
+      "description": "I gave the lecture questions about how machines learn through games an unlikely cast. Socrates interrogates a stack of matchboxes, Sherlock Holmes investigates checkers, and a Renaissance strategist sizes up an Atari cabinet. I put a lot of work into choosing the images so each scene could help explain the answer.",
+      "title": "History of AI",
+      "week": 3,
+      "weekLabel": "WK03",
+      "media": [
+        {
+          "title": "History of AI",
+          "type": "presentation",
+          "path": "assets/scrapbook/wk03-history-of-ai/history-of-ai.pptx",
+          "originalFilename": "WK03_History of AI.pptx",
+          "slides": [
+            {
+              "number": 1,
+              "path": "assets/scrapbook/wk03-history-of-ai/slides/slide-01.png",
+              "width": 2560,
+              "height": 1440
+            },
+            {
+              "number": 2,
+              "path": "assets/scrapbook/wk03-history-of-ai/slides/slide-02.png",
+              "width": 2560,
+              "height": 1440
+            },
+            {
+              "number": 3,
+              "path": "assets/scrapbook/wk03-history-of-ai/slides/slide-03.png",
+              "width": 2560,
+              "height": 1440
+            },
+            {
+              "number": 4,
+              "path": "assets/scrapbook/wk03-history-of-ai/slides/slide-04.png",
+              "width": 2560,
+              "height": 1440
+            },
+            {
+              "number": 5,
+              "path": "assets/scrapbook/wk03-history-of-ai/slides/slide-05.png",
+              "width": 2560,
+              "height": 1440
+            },
+            {
+              "number": 6,
+              "path": "assets/scrapbook/wk03-history-of-ai/slides/slide-06.png",
+              "width": 2560,
+              "height": 1440
+            }
+          ],
+          "mimeType": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+          "previewPath": "assets/scrapbook/wk03-history-of-ai/slides/slide-01.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk03-history-of-ai/slides/slide-01.png"
+    },
+    {
+      "id": "glitches-in-the-simulation",
+      "assignmentTitle": "Making a GenAI Video",
+      "description": "I wanted the glitches to be funny without any dialogue or text. In one, a jogger gets to the point where his surroundings just stop loading. In the other, a man ends up surrounded by an unreasonable number of golden retrievers. Apparently the simulation ran out of scenery but had plenty of dogs.",
+      "title": "Glitches in the Simulation",
+      "week": 7,
+      "weekLabel": "WK07",
+      "media": [
+        {
+          "title": "Glitches in the Simulation",
+          "type": "video",
+          "path": "assets/scrapbook/wk07-glitches-in-the-simulation/glitches-in-the-simulation.mp4",
+          "originalFilename": "WK07_GlitchesInTheSimulation_TessaErman.mp4",
+          "mimeType": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 16,
+          "thumbnailPath": "assets/scrapbook/wk07-glitches-in-the-simulation/thumbnails/glitches-in-the-simulation.png",
+          "thumbnailTimeSeconds": 13.25,
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "previewPath": "assets/scrapbook/wk07-glitches-in-the-simulation/thumbnails/glitches-in-the-simulation.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk07-glitches-in-the-simulation/thumbnails/glitches-in-the-simulation.png"
+    },
+    {
+      "id": "hype-rome",
+      "assignmentTitle": "CSIT 150 Midterm (Knowledge module)",
+      "description": "Instead of writing a conventional research paper, I used a NotebookLM video on Rome’s collapse to set up a game: pick three modern technologies and try to patch the empire. H.Y.P.E. confidently concludes that Rome would survive. Then it gives you the option to attack that conclusion, defend it, or ask a better question.",
+      "title": "H.Y.P.E. — Rome Video",
+      "week": 7,
+      "weekLabel": "WK07",
+      "media": [
+        {
+          "title": "Rome Video",
+          "type": "video",
+          "path": "assets/scrapbook/wk07-hype-rome/hype-rome.mp4",
+          "originalFilename": "video_rome.mp4",
+          "mimeType": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "durationSeconds": 84.217,
+          "thumbnailPath": "assets/scrapbook/wk07-hype-rome/thumbnails/hype-rome.png",
+          "thumbnailTimeSeconds": 10.1,
+          "thumbnailWidth": 720,
+          "thumbnailHeight": 1280,
+          "previewPath": "assets/scrapbook/wk07-hype-rome/thumbnails/hype-rome.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk07-hype-rome/thumbnails/hype-rome.png"
+    },
+    {
+      "id": "how-i-treat-ai",
+      "assignmentTitle": "AI Collaborator Feelings",
+      "description": "I asked ChatGPT to draw how I treat it, then put the result next to its answer from more than a year earlier. One robot was buried in “STOP CHANGING WORDING” notes. The other got a blanket and a heart. When ChatGPT softened the comparison, I asked it to be more blunt.",
+      "title": "How I Treat AI",
+      "week": 8,
+      "weekLabel": "WK08",
+      "media": [
+        {
+          "title": "How I Treat AI",
+          "type": "image",
+          "path": "assets/scrapbook/wk08-how-i-treat-ai/how-i-treat-ai.png",
+          "originalFilename": "WK08_HowITreatAI_TessaErman.png",
+          "width": 2197,
+          "height": 2045,
+          "mimeType": "image/png",
+          "previewPath": "assets/scrapbook/wk08-how-i-treat-ai/how-i-treat-ai.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk08-how-i-treat-ai/how-i-treat-ai.png"
+    },
+    {
+      "id": "the-idea-graveyard",
+      "assignmentTitle": "Make a Comic Book + Make a Movie Clip Based on a Scene from Your Comic Book",
+      "title": "The Idea Graveyard",
+      "week": 9,
+      "weekLabel": "WK09",
+      "media": [
+        {
+          "title": "The Idea Graveyard Comic",
+          "viewerTitle": "The Idea Graveyard — Comic",
+          "assignmentTitle": "Make a Comic Book",
+          "description": "I turned my search for a useful final project into a spooky comedy. Every rejected AI app gets its own tiny gravestone, right up until the ideas revolt. Apparently, putting “AI-powered” in front of an existing product does not constitute an original idea.",
+          "type": "comic",
+          "path": "assets/scrapbook/wk09-the-idea-graveyard/the-idea-graveyard.pdf",
+          "originalFilename": "WK09_The_Idea_Graveyard_Tessa_Erman.pdf",
+          "pages": [
+            {
+              "number": 1,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-01-cover.png",
+              "width": 1024,
+              "height": 1536,
+              "role": "cover"
+            },
+            {
+              "number": 2,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-02.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 3,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-03.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 4,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-04.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 5,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-05.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 6,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-06.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 7,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-07.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 8,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-08.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 9,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-09.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 10,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-10.png",
+              "width": 1024,
+              "height": 1536
+            },
+            {
+              "number": 11,
+              "path": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-11.png",
+              "width": 1024,
+              "height": 1536
+            }
+          ],
+          "mimeType": "application/pdf",
+          "previewPath": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-01-cover.png"
+        },
+        {
+          "title": "The Idea Graveyard Animation",
+          "viewerTitle": "The Idea Graveyard — Animation",
+          "assignmentTitle": "Make a Movie Clip Based on a Scene from Your Comic Book",
+          "description": "I used Omni Flash to bring a scene from my comic to life, including the big red REJECT button. Getting the character's expression right turned into its own little adventure. At one point, I had to ask the video model to please make cartoon me look less scary.",
+          "type": "video",
+          "path": "assets/scrapbook/wk09-the-idea-graveyard/the-idea-graveyard-animation.mp4",
+          "originalFilename": "WK09_Idea_Graveyard_Vid_Tessa_Erman.mp4",
+          "mimeType": "video/mp4",
+          "width": 720,
+          "height": 1280,
+          "durationSeconds": 16.942,
+          "thumbnailPath": "assets/scrapbook/wk09-the-idea-graveyard/thumbnails/the-idea-graveyard-animation.png",
+          "thumbnailTimeSeconds": 2,
+          "thumbnailWidth": 720,
+          "thumbnailHeight": 1280,
+          "previewPath": "assets/scrapbook/wk09-the-idea-graveyard/thumbnails/the-idea-graveyard-animation.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk09-the-idea-graveyard/pages/page-01-cover.png"
+    },
+    {
+      "id": "cloud-ai-vs-local-ai",
+      "assignmentTitle": "Cloud AI vs Local AI",
+      "description": "Jake spent days setting up a local model; I paid $20 and opened a chat. For the video, I wanted to show myself sipping tea while my AI worked furiously, and Jake working furiously while his AI lounged. Then I flipped the joke: Jake got a better model running, and I hit my token limit.",
+      "title": "Cloud AI vs Local AI",
+      "week": 12,
+      "weekLabel": "WK12",
+      "media": [
+        {
+          "title": "Cloud AI vs Local AI",
+          "type": "video",
+          "path": "assets/scrapbook/wk12-cloud-ai-vs-local-ai/cloud-ai-vs-local-ai.mp4",
+          "originalFilename": "WK12_Cloud_vs_Local_CSIT150_TessaErman.mp4",
+          "mimeType": "video/mp4",
+          "width": 1280,
+          "height": 720,
+          "durationSeconds": 353.128,
+          "thumbnailPath": "assets/scrapbook/wk12-cloud-ai-vs-local-ai/thumbnails/cloud-ai-vs-local-ai.png",
+          "thumbnailTimeSeconds": 42.333,
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "previewPath": "assets/scrapbook/wk12-cloud-ai-vs-local-ai/thumbnails/cloud-ai-vs-local-ai.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk12-cloud-ai-vs-local-ai/thumbnails/cloud-ai-vs-local-ai.png"
+    },
+    {
+      "id": "stanford-ai-index-2026",
+      "assignmentTitle": "Stanford AI Index 2026",
+      "title": "Stanford AI Index 2026",
+      "week": 12,
+      "weekLabel": "WK12",
+      "media": [
+        {
+          "title": "AI Oversight",
+          "description": "I wanted to explore whether democratic institutions could realistically keep pace with AI development. Putting model releases alongside elections, hearings, and legislative processes made the difference in speed particularly apparent. AI moves in product cycles. Democracy moves in election cycles.",
+          "type": "image",
+          "path": "assets/scrapbook/wk12-stanford-ai-index-2026/ai-oversight.png",
+          "originalFilename": "WK12_AI_Oversight_CSIT150_TessaErman.png",
+          "width": 1122,
+          "height": 1402,
+          "mimeType": "image/png",
+          "previewPath": "assets/scrapbook/wk12-stanford-ai-index-2026/ai-oversight.png"
+        },
+        {
+          "title": "AI House of Cards",
+          "viewerTitle": "The AI House of Cards",
+          "description": "Rather than simply summarizing the Stanford AI Index, I wanted to examine how its findings held up by November. I visualized the AI boom as a literal house of cards, supported by everything from chip manufacturing and corporate leadership to energy, talent, and public trust.",
+          "type": "image",
+          "path": "assets/scrapbook/wk12-stanford-ai-index-2026/ai-house-of-cards.png",
+          "originalFilename": "WK12_AI_House_of_Cards_CSIT150_TessaErman.png",
+          "width": 1119,
+          "height": 1148,
+          "mimeType": "image/png",
+          "previewPath": "assets/scrapbook/wk12-stanford-ai-index-2026/ai-house-of-cards.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk12-stanford-ai-index-2026/ai-oversight.png"
+    },
+    {
+      "id": "who-am-i",
+      "assignmentTitle": "Who Am I?",
+      "description": "I asked ChatGPT for a picture of my life, not just a picture of me. The first pass was too literal and gave me a cat. I don’t have a cat. The details I actually liked were my Switch, the flannel, the warm lighting, and the sunset. Those felt like my life.",
+      "title": "Who Am I?",
+      "week": 13,
+      "weekLabel": "WK13",
+      "media": [
+        {
+          "title": "Who Am I? Illustration",
+          "type": "image",
+          "path": "assets/scrapbook/wk13-who-am-i/who-am-i.png",
+          "originalFilename": "Who_Am_I.png",
+          "width": 1672,
+          "height": 941,
+          "mimeType": "image/png",
+          "previewPath": "assets/scrapbook/wk13-who-am-i/who-am-i.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/wk13-who-am-i/who-am-i.png"
+    },
+    {
+      "id": "the-last-employee",
+      "assignmentTitle": "The Last Employee",
+      "description": "I used Flow and Veo to make a deadpan office comedy about Quinn, a robot who still has to deal with computer errors and a printer that says “PC LOAD LETTER.” For the ending, I wanted to skip the shot of Quinn leaving and cut straight to the empty office. Let the phones ring.",
+      "journalDate": "Late October",
+      "assignmentNote": "Unsubmitted work in progress; no confirmed assignment week",
+      "title": "The Last Employee",
+      "week": null,
+      "weekLabel": null,
+      "status": "work-in-progress",
+      "statusLabel": "Work in progress",
+      "media": [
+        {
+          "title": "The Last Employee",
+          "type": "video",
+          "path": "assets/scrapbook/the-last-employee/the-last-employee-web.mp4",
+          "originalFilename": "the_last_employee.mp4",
+          "mimeType": "video/mp4",
+          "width": 960,
+          "height": 540,
+          "durationSeconds": 118.453,
+          "thumbnailPath": "assets/scrapbook/the-last-employee/thumbnails/the-last-employee.png",
+          "thumbnailTimeSeconds": 37.969,
+          "thumbnailWidth": 1280,
+          "thumbnailHeight": 720,
+          "previewPath": "assets/scrapbook/the-last-employee/thumbnails/the-last-employee.png"
+        }
+      ],
+      "previewPath": "assets/scrapbook/the-last-employee/thumbnails/the-last-employee.png"
+    }
+  ],
+  "issues": []
+}

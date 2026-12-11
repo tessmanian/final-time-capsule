@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211914">
+  <meta name="description" content="Tessa Erman’s Fall 2026 AI course time capsule from MiraCosta College.">
+  <title>Fall 2026 AI Time Capsule</title>
+  <link rel="icon" href="assets/icons/capsule.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="capsule">
+    <header class="masthead">
+      <div class="masthead-title">
+        <span class="seal" aria-hidden="true">✦</span>
+        <div>
+          <p class="eyebrow">Tessa Erman <span aria-hidden="true">·</span> MiraCosta College</p>
+          <h1>Fall 2026 AI Time Capsule</h1>
+        </div>
+      </div>
+      <div class="course-note">
+        <span class="eyebrow">August – December 2026</span>
+        <span>AI Concepts with Coach White</span>
+      </div>
+    </header>
+
+    <div class="room" id="room" role="group" aria-label="Illustrated study">
+      <img class="room-art" src="assets/images/study.jpeg" width="2720" height="1530" alt="A sunlit coastal study with a sleeping dog, a record player, and a desk full of semester keepsakes." fetchpriority="high">
+      <div class="room-items" id="room-items"></div>
+      <canvas class="curtain curtain-left" aria-hidden="true"></canvas>
+      <canvas class="curtain curtain-right" aria-hidden="true"></canvas>
+      <canvas class="steam" aria-hidden="true"></canvas>
+      <div class="sleeping-dog" aria-hidden="true"><span>z<span>z</span><strong>z</strong></span></div>
+    </div>
+
+    <footer class="room-footer">
+      <details class="room-explorer" id="room-explorer">
+        <summary class="footer-prompt" aria-controls="object-index">Explore the objects in the room</summary>
+        <nav class="object-index" id="object-index" aria-label="Room objects"></nav>
+      </details>
+    </footer>
+    <p id="local-file-notice" class="local-notice" hidden>Start the local server to explore the room. See README.md for the command.</p>
+    <noscript><p class="local-notice">Enable JavaScript to explore the room.</p></noscript>
+  </main>
+
+  <dialog id="experience" class="experience" aria-labelledby="experience-title">
+    <div class="experience-shell">
+      <button class="close-control" type="button" aria-label="Close and return to the room" autofocus>×</button>
+      <div class="experience-content" id="experience-content"></div>
+    </div>
+  </dialog>
+  <script>
+    if (location.protocol === 'file:') document.getElementById('local-file-notice').hidden = false;
+  </script>
+</body>
+</html>

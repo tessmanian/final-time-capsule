@@ -1,0 +1,62 @@
+[
+  {
+    "id": "firehose",
+    "title": "Sippin’ From the Firehose",
+    "tool": "Suno",
+    "kind": "song",
+    "path": "assets/audio/firehose.mp3",
+    "mimeType": "audio/mpeg",
+    "originalFilename": "Sippin_From_the_Firehose_Tessa_Erman.mp3",
+    "bytes": 5724310
+  },
+  {
+    "id": "persuading",
+    "title": "Who’s Persuading You?",
+    "tool": "Suno",
+    "kind": "song",
+    "path": "assets/audio/whos-persuading-you.mp3",
+    "mimeType": "audio/mpeg",
+    "originalFilename": "WK04_Who’s Persuading You_TessaErman.mp3",
+    "bytes": 5401080
+  },
+  {
+    "id": "hype",
+    "title": "H.Y.P.E. main clip",
+    "tool": "Suno",
+    "kind": "midterm audio",
+    "path": "assets/audio/hype-main.mp3",
+    "mimeType": "audio/mpeg",
+    "originalFilename": "audio_hype.mp3",
+    "bytes": 176852
+  },
+  {
+    "id": "hype-piano",
+    "title": "H.Y.P.E. piano clip",
+    "tool": "Suno",
+    "kind": "midterm audio",
+    "path": "assets/audio/hype-piano.mp3",
+    "mimeType": "audio/mpeg",
+    "originalFilename": "audio_piano.mp3",
+    "bytes": 292011
+  },
+  {
+    "id": "hype-strings",
+    "title": "H.Y.P.E. strings clip",
+    "tool": "Suno",
+    "kind": "midterm audio",
+    "path": "assets/audio/hype-strings.mp3",
+    "mimeType": "audio/mpeg",
+    "originalFilename": "audio_strings.mp3",
+    "bytes": 243076
+  },
+  {
+    "id": "empathy",
+    "title": "Weaponized Corporate Empathy",
+    "tool": null,
+    "kind": "podcast",
+    "path": "assets/audio/empathy-podcast.m4a",
+    "mimeType": "audio/mp4",
+    "originalFilename": "WK03_Design Thinking and AI (Weaponized_Corporate_Empathy)_Tessa Erman.m4a",
+    "bytes": 43778928
+  }
+]

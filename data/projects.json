@@ -1,0 +1,45 @@
+[
+  {
+    "id": "hype",
+    "title": "H.Y.P.E. — Human Yield & Potential Evaluator",
+    "type": "website",
+    "url": "https://tessmanian.github.io/hype-midterm/",
+    "action": "open-external",
+    "description": "An interactive midterm that evaluates what humans contribute in an AI-enabled world."
+  },
+  {
+    "id": "revolving-boardroom",
+    "title": "The Revolving Boardroom",
+    "type": "dashboard",
+    "url": "https://the-revolving-boardroom.ai.studio/",
+    "action": "open-external",
+    "description": "An interactive dashboard about executive departures and comebacks."
+  },
+  {
+    "id": "attention-manager",
+    "title": "AI Attention Manager",
+    "type": "notebook",
+    "url": "https://notebook.google.com/notebook/a2852470-be3a-44f2-8192-25119fae0327/preview",
+    "action": "open-external",
+    "description": "A Gemini Notebook prototype for cutting through repetitive coverage and finding contrasting perspectives.",
+    "accessNote": "Gemini Notebook preview; access depends on the Notebook’s sharing settings."
+  },
+  {
+    "id": "tower-of-ai",
+    "title": "The Tower of AI",
+    "type": "python",
+    "path": "assets/projects/ai_adventure.py",
+    "action": "download",
+    "filename": "ai_adventure.py",
+    "runCommand": "python3 ai_adventure.py",
+    "description": "A scripted text adventure that turns a generative AI quiz into a game."
+  },
+  {
+    "id": "digital-fire-escape",
+    "title": "The Digital Fire Escape",
+    "type": "pdf",
+    "path": "assets/projects/digital-fire-escape.pdf",
+    "action": "open-pdf",
+    "description": "The submitted design-thinking report and visual prototype for helping people recover access to digital accounts."
+  }
+]

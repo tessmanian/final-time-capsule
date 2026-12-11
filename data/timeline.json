@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "title": "Frontier AI model releases · Fall 2026",
+  "dateRange": {
+    "start": "2026-08-01",
+    "end": "2026-12-10",
+    "inclusive": true
+  },
+  "scope": "Selected major releases from U.S.-based companies (Anthropic, Google, Meta, OpenAI, and xAI), plus two Alibaba Qwen releases. Includes notable speech and image models but excludes rumors, minor snapshots, and separate assistant products. Co-launched models share one entry; previews and restricted rollouts are labeled.",
+  "months": [
+    {
+      "month": "2026-08",
+      "label": "August 2026",
+      "releases": [
+        {
+          "releaseDate": "2026-08-03",
+          "company": "Alibaba",
+          "models": [
+            "Qwen3.8-Max"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Alibaba’s flagship combined native visual understanding with a one-million-token context for long coding and research tasks.",
+          "sourceUrl": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen3-8-max?_p_lc=1",
+          "releaseNote": "Alibaba’s formal launch was August 3; its international Model Studio changelog lists the API entry on August 2.",
+          "additionalSourceUrls": [
+            "https://qwen.ai/blog?id=qwen3.8",
+            "https://docs.modelstudio.console.alibabacloud.com/en/model-studio/newly-released-models"
+          ]
+        },
+        {
+          "releaseDate": "2026-08-12",
+          "company": "xAI",
+          "models": [
+            "Grok 4.6"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Grok 4.6 improved long-running coding agents and expanded what Grok could do with interactive and visual projects.",
+          "sourceUrl": "https://spacexsi.com/news/grok-4-6"
+        },
+        {
+          "releaseDate": "2026-08-13",
+          "company": "Google DeepMind",
+          "models": [
+            "Gemini 3.7 Flash"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Google improved software engineering and tool-driven work in its fast Flash line while halving the original 3.6 Flash token price at launch.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/"
+        }
+      ]
+    },
+    {
+      "month": "2026-09",
+      "label": "September 2026",
+      "releases": [
+        {
+          "releaseDate": "2026-09-03",
+          "company": "OpenAI",
+          "models": [
+            "GPT-6 Astra"
+          ],
+          "releaseStage": "initial-rollout",
+          "significance": "The first GPT-6 model substantially improved coding, computer use, and complex work that requires several steps.",
+          "sourceUrl": "https://openai.com/index/gpt-6-astra/",
+          "releaseNote": "OpenAI began with a limited group of organizations before widening access.",
+          "additionalSourceUrls": [
+            "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          ]
+        },
+        {
+          "releaseDate": "2026-09-15",
+          "company": "Anthropic",
+          "models": [
+            "Claude Fable 5.1",
+            "Claude Mythos 5.1"
+          ],
+          "releaseStage": "tiered-release",
+          "significance": "Anthropic advanced its highest-capability model line for coding and research, with broader access to Fable and controlled access to Mythos.",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+          "additionalSourceUrls": [
+            "https://www.anthropic.com/news/models"
+          ]
+        },
+        {
+          "releaseDate": "2026-09-21",
+          "company": "xAI",
+          "models": [
+            "Grok 4.7"
+          ],
+          "releaseStage": "public-release",
+          "significance": "A larger base model helped Grok sustain longer coding and knowledge-work tasks and check its own work more carefully.",
+          "sourceUrl": "https://spacexsi.com/news/grok-4-7"
+        },
+        {
+          "releaseDate": "2026-09-22",
+          "company": "Anthropic",
+          "models": [
+            "Claude Opus 5.5"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Anthropic improved its flagship Opus line for multi-step coding and professional work while reducing costs on typical workloads.",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-5"
+        },
+        {
+          "releaseDate": "2026-09-28",
+          "company": "Anthropic",
+          "models": [
+            "Claude Sonnet 5.5"
+          ],
+          "releaseStage": "public-release",
+          "significance": "The new Sonnet improved coding and professional tasks while running more than 30 percent faster than Sonnet 5, according to Anthropic.",
+          "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5"
+        },
+        {
+          "releaseDate": "2026-09-29",
+          "company": "OpenAI",
+          "models": [
+            "GPT-6.1 Sol"
+          ],
+          "releaseStage": "public-release",
+          "significance": "OpenAI brought coding, computer use, and professional work close to GPT-6 Astra’s capability at one-fifth of Astra’s standard token price.",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-sol/",
+          "additionalSourceUrls": [
+            "https://deploymentsafety.openai.com/gpt-6-1-sol"
+          ]
+        }
+      ]
+    },
+    {
+      "month": "2026-10",
+      "label": "October 2026",
+      "releases": [
+        {
+          "releaseDate": "2026-10-12",
+          "company": "Meta",
+          "models": [
+            "Muse Wonder",
+            "Muse Wonder Full"
+          ],
+          "releaseStage": "tiered-release",
+          "significance": "Meta’s frontier models combined stronger coding and professional reasoning with memory and focus features for long-running work.",
+          "sourceUrl": "https://research.meta.ai/blog/muse-wonder",
+          "releaseNote": "Muse Wonder launched in the Meta Model API and Muse Code; Muse Wonder Full launched for Muse Code subscribers."
+        },
+        {
+          "releaseDate": "2026-10-13",
+          "company": "Google DeepMind",
+          "models": [
+            "Gemini 4 Argon"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Google made its first Gemini 4 flagship broadly available for demanding software, finance, and research work.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+          "releaseNote": "Google introduced Argon on September 30 and opened broad access on October 13.",
+          "additionalSourceUrls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+          ]
+        }
+      ]
+    },
+    {
+      "month": "2026-11",
+      "label": "November 2026",
+      "releases": [
+        {
+          "releaseDate": "2026-11-09",
+          "company": "Anthropic",
+          "models": [
+            "Claude Fable 5.2",
+            "Claude Mythos 5.2"
+          ],
+          "releaseStage": "tiered-release",
+          "significance": "The updated pair improved demanding coding, finance, and scientific work while generating responses faster and at lower standard pricing than the 5.1 models.",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "releaseNote": "Fable was broadly available; Mythos access was restricted."
+        },
+        {
+          "releaseDate": "2026-11-10",
+          "company": "Google DeepMind",
+          "models": [
+            "Gemini 4 Carbon"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Carbon moved from restricted testing to developer and consumer availability, targeting extended reasoning across software engineering, research, and professional work.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+        },
+        {
+          "releaseDate": "2026-11-16",
+          "company": "Alibaba",
+          "models": [
+            "Qwen4-Max"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Alibaba’s new flagship improved long, tool-driven professional and coding tasks while retaining native vision and a one-million-token context.",
+          "sourceUrl": "https://qwen.ai/blog/qwen4-max",
+          "additionalSourceUrls": [
+            "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1"
+          ]
+        },
+        {
+          "releaseDate": "2026-11-17",
+          "company": "OpenAI",
+          "models": [
+            "GPT-6.2 Astra",
+            "GPT-6.2 Sol"
+          ],
+          "releaseStage": "public-release",
+          "significance": "OpenAI improved coding, computer use, and professional deliverables while reducing the output tokens needed on demanding tasks.",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+          "additionalSourceUrls": [
+            "https://help.openai.com/en/articles/9624314-model-release-notes"
+          ]
+        },
+        {
+          "releaseDate": "2026-11-18",
+          "company": "Google DeepMind",
+          "models": [
+            "Gemini 4 Neon"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Neon offered a faster option for complex coding, analysis, and scientific work than the deeper, slower Carbon tier.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+        }
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "December 2026",
+      "releases": [
+        {
+          "releaseDate": "2026-12-02",
+          "company": "Google DeepMind",
+          "models": [
+            "Gemini 4 Live",
+            "Gemini 4 Live Translate"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Google released real-time voice models for more natural conversations and simultaneous speech translation.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "releaseDate": "2026-12-08",
+          "company": "Google DeepMind",
+          "models": [
+            "Nano Banana 3"
+          ],
+          "releaseStage": "public-release",
+          "significance": "Google’s new image model added object-level and layered editing so creators could change part of an image without rebuilding the whole scene.",
+          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        }
+      ]
+    }
+  ]
+}
